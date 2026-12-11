@@ -1,7 +1,7 @@
 {
   "name": "xinqiao-dsh-workbench-workspace",
   "private": true,
-  "version": "0.4.0-preview.1",
+  "version": "0.4.0-preview.2",
   "type": "module",
   "author": {
     "name": "单蔡鑫",
@@ -21,6 +21,25 @@
     "test:core": "node tooling/dsh-harness-delegation/run-tests.mjs",
     "smoke": "node tooling/dsh-harness-delegation/runtime-smoke.mjs",
     "pack": "node scripts/pack-suite.mjs",
-    "setup": "npm ci --prefix tooling/dsh-harness-delegation/adapter-dependencies --ignore-scripts && node scripts/link-dev-dependencies.mjs"
+    "setup": "npm ci --prefix tooling/dsh-harness-delegation/adapter-dependencies --ignore-scripts && node scripts/link-dev-dependencies.mjs",
+    "stamp:identity": "node scripts/stamp-project-identity.mjs && npm run prepare:client"
+  },
+  "copyright": "© 2026 湘潭市元构科技有限责任公司",
+  "xinqiaoProjectIdentity": {
+    "projectName": "鑫桥 · DSH 委派工作台",
+    "englishName": "XinBridge DSH Delegation Workbench",
+    "version": "0.4.0-preview.2",
+    "copyrightHolder": "湘潭市元构科技有限责任公司",
+    "developer": "单蔡鑫",
+    "maintainer": "单蔡鑫",
+    "contactEmail": "3239004397@qq.com",
+    "copyright": "© 2026 湘潭市元构科技有限责任公司",
+    "sourceRepository": "scxai-top/xinqiao-dsh-workbench",
+    "sourceUrl": "https://github.com/scxai-top/xinqiao-dsh-workbench",
+    "scope": "本项目有权授权的原创贡献、整合与修改部分；第三方材料继续适用原有版权和许可。",
+    "license": "Apache-2.0 for own contributions; third-party licenses apply separately",
+    "rightsNotice": "侵权必究。对超出适用授权、侵害合法权利或违反适用许可的行为，权利人保留依法追究责任的权利。依许可正常使用、修改、分发和商用不因本声明而被禁止。",
+    "recordedAt": "2026-12-11",
+    "recordedFrom": "维护者提供的本版本项目署名信息；不替代第三方原有权利与来源记录。"
   }
 }

@@ -1,4 +1,20 @@
+/* XINQIAO-PROJECT-IDENTITY-BEGIN
+ * Project: 鑫桥 · DSH 委派工作台
+ * Project copyright (own contributions and modifications): © 2026 湘潭市元构科技有限责任公司
+ * Developer / Maintainer: 单蔡鑫 <3239004397@qq.com>
+ * Canonical source: https://github.com/scxai-top/xinqiao-dsh-workbench
+ * Scope: 原创贡献、项目整合与有权授权的修改部分；第三方声明继续保留。
+ * Rights notice: 侵权必究。依适用许可正常使用、修改、分发和商用不受本声明禁止。
+ * XINQIAO-PROJECT-IDENTITY-END */
 /** Generated from management-client.js and campus/client.js. Run npm run prepare:client. */
+/* XINQIAO-PROJECT-IDENTITY-BEGIN
+ * Project: 鑫桥 · DSH 委派工作台
+ * Project copyright (own contributions and modifications): © 2026 湘潭市元构科技有限责任公司
+ * Developer / Maintainer: 单蔡鑫 <3239004397@qq.com>
+ * Canonical source: https://github.com/scxai-top/xinqiao-dsh-workbench
+ * Scope: 原创贡献、项目整合与有权授权的修改部分；第三方声明继续保留。
+ * Rights notice: 侵权必究。依适用许可正常使用、修改、分发和商用不受本声明禁止。
+ * XINQIAO-PROJECT-IDENTITY-END */
 window.__ModuleLoader__.load({
   id: '@local/dsh-harness-delegation',
   factory(require) {
@@ -140,7 +156,7 @@ window.__ModuleLoader__.load({
           h('aside',null,h('h3',null,'任务空间'),h('small',null,`${snapshot?.projects.length??0} 个项目 · 数据保存在当前 DSH Profile`),
             h('div',{className:'actions'},h('button',{className:'secondary',disabled:busy,onClick:()=>{selected.current=null;setProject(null);setNewTitle('');setBrief({});createdRequest.current=null;setNotice(null)}},'新建任务空间')),
             ...(snapshot?.projects??[]).map(p=>h('button',{key:p.id,className:'project'+(project?.id===p.id?' selected':''),disabled:busy,onClick:()=>run(()=>view(p.id),'已打开项目')},p.title||'未命名项目',h('small',null,`${p.confirmed?'已确认':'需求讨论中'} · v${p.revision} · ${p.files} 份资料`))),
-            h('div',{className:'foot'},'v0.4.0-preview.1',h('br'),'开发者：单蔡鑫',h('br'),'校园协作作为应用场景，执行始终复用原委派核心。')),
+            h('div',{className:'foot'},'v0.4.0-preview.2',h('br'),'湘潭市元构科技有限责任公司',h('br'),'开发者：单蔡鑫',h('br'),h('a',{href:'https://github.com/scxai-top/xinqiao-dsh-workbench',target:'_blank',rel:'noreferrer'},'GitHub 项目来源 ↗'),h('br'),'原创及有权授权部分 · 侵权必究')),
           h('div',{className:'body'},h('fieldset',{disabled:busy},
             !project?h(React.Fragment,null,
               h('section',{className:'card'},h('h2',null,'从一个还不完整的想法开始'),h('p',null,'先在 DSH 新建或打开一个 DeepSeek 主对话，然后绑定项目。不会切换对话模型，也不要求配置第二套 API。'),

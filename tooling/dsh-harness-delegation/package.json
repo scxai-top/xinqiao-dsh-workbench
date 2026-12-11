@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-harness-delegation",
-  "version": "0.4.0-preview.1",
+  "version": "0.4.0-preview.2",
   "private": true,
   "type": "module",
   "description": "鑫桥 DSH 委派工作台整合版：原生 CLI 委派核心、可视化指挥台和校园应用，一个安装包分层维护",
@@ -44,7 +44,8 @@
     "./plugin-system/archive": "./plugin-system/archive.js",
     "./plugin-system/marketplace": "./plugin-system/marketplace.js",
     "./campus": "./campus/index.js",
-    "./campus-ui": "./campus/client.js"
+    "./campus-ui": "./campus/client.js",
+    "./project-identity": "./project-identity.js"
   },
   "files": [
     "index.js",
@@ -192,7 +193,9 @@
     "campus/skills/campus-partner/SKILL.md",
     "campus/store.js",
     "management-client.js",
-    "SUITE-COMPONENTS.json"
+    "SUITE-COMPONENTS.json",
+    "PROJECT-IDENTITY.json",
+    "project-identity.js"
   ],
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
@@ -272,19 +275,19 @@
   "dshAttribution": {
     "productName": "鑫桥 · DSH 委派工作台",
     "englishName": "XinBridge DSH Delegation Workbench",
-    "copyrightHolder": "单蔡鑫",
+    "copyrightHolder": "湘潭市元构科技有限责任公司",
     "developer": "单蔡鑫",
     "contactEmail": "3239004397@qq.com",
-    "copyright": "© 2026 单蔡鑫",
+    "copyright": "© 2026 湘潭市元构科技有限责任公司",
     "sourceUrl": "https://github.com/scxai-top/xinqiao-dsh-workbench",
     "license": "Apache-2.0 (own contributions; third-party licenses apply separately)",
-    "summary": "允许使用、修改、分发和商用；须按适用许可保留版权、许可及来源声明，修改文件须注明变更。",
+    "summary": "允许依适用许可使用、修改、分发和商用；保留适用版权、来源及修改声明。侵权必究。",
     "thirdPartyNotice": "第三方代码、依赖、资源与商标归各自权利人所有，继续适用各自许可。",
     "independentNotice": "独立第三方插件，非 DeepSeek、OpenAI、Anthropic 官方产品。",
     "originalSourceUrl": "https://github.com/scxai-top/deepseek-harness-delegation"
   },
   "xinqiaoSuite": {
-    "version": "0.4.0-preview.1",
+    "version": "0.4.0-preview.2",
     "components": {
       "delegation-core": {
         "version": "0.1.9-preview.64",
@@ -299,5 +302,23 @@
       }
     },
     "sourceRepository": "scxai-top/xinqiao-dsh-workbench"
+  },
+  "copyright": "© 2026 湘潭市元构科技有限责任公司",
+  "xinqiaoProjectIdentity": {
+    "projectName": "鑫桥 · DSH 委派工作台",
+    "englishName": "XinBridge DSH Delegation Workbench",
+    "version": "0.4.0-preview.2",
+    "copyrightHolder": "湘潭市元构科技有限责任公司",
+    "developer": "单蔡鑫",
+    "maintainer": "单蔡鑫",
+    "contactEmail": "3239004397@qq.com",
+    "copyright": "© 2026 湘潭市元构科技有限责任公司",
+    "sourceRepository": "scxai-top/xinqiao-dsh-workbench",
+    "sourceUrl": "https://github.com/scxai-top/xinqiao-dsh-workbench",
+    "scope": "本项目有权授权的原创贡献、整合与修改部分；第三方材料继续适用原有版权和许可。",
+    "license": "Apache-2.0 for own contributions; third-party licenses apply separately",
+    "rightsNotice": "侵权必究。对超出适用授权、侵害合法权利或违反适用许可的行为，权利人保留依法追究责任的权利。依许可正常使用、修改、分发和商用不因本声明而被禁止。",
+    "recordedAt": "2026-12-11",
+    "recordedFrom": "维护者提供的本版本项目署名信息；不替代第三方原有权利与来源记录。"
   }
 }

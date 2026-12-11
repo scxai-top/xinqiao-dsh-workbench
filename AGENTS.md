@@ -6,4 +6,8 @@
 
 源码不含个人 Profile、对话、认证、下载工具和旧组织编排项目。保留所有原始来源、版权和第三方声明。npm test 验证整合与校园流程，npm run smoke 验证核心稳定身份；核心改动还需 npm run test:core。打包 npm run pack -- macos-arm64（或 windows-x64 / windows-arm64），输出目录不能已经存在。
 
-当前仓库私有，新发布不改变旧仓库可见性。文档明确 Windows/未验证 CLI 边界，合成测试不能当真实学生收益。
+本版本按维护者要求将整合仓库设为公开；旧仓库可见性保持原样。文档明确 Windows/未验证 CLI 边界，合成测试不能当真实学生收益。
+
+## 项目署名
+
+本版本项目版权主体：湘潭市元构科技有限责任公司；开发者和维护者：单蔡鑫；公开邮箱：3239004397@qq.com。规范来源：https://github.com/scxai-top/xinqiao-dsh-workbench 。该信息只适用于有权授权的原创、整合和修改贡献。保留第三方原有版权及许可，不要求扫描工具忽略其他来源。源文件头由 npm run stamp:identity 维护。

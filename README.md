@@ -4,11 +4,15 @@
 
 这是安装在 **DeepSeek Harness（DSH）** 内的原生插件。主对话继续使用原有模型，外部 CLI 在独立子会话中执行任务，结果回到主持 AI 汇总；用户保留最终判断。
 
-当前整合版：**0.4.0-preview.1**。一个安装包包含委派执行核心、可视化指挥台和校园协作应用。
+当前整合版：**0.4.0-preview.2**。一个安装包包含委派执行核心、可视化指挥台和校园协作应用。
 
-作者、开发者及原创部分版权主体：**单蔡鑫**。公开邮箱：**3239004397@qq.com**。
+本版本项目版权主体：**湘潭市元构科技有限责任公司**。开发者、维护者：**单蔡鑫**。公开邮箱：**3239004397@qq.com**。
 
-本整合项目：**https://github.com/scxai-top/xinqiao-dsh-workbench**。
+**© 2026 湘潭市元构科技有限责任公司。侵权必究。** 声明限于有权授权的原创贡献、整合与修改部分；依法、依许可使用、修改、分发和商用仍被允许。第三方声明继续保留，详见 [版权与来源](COPYRIGHT.md)。
+
+机器可读身份：[PROJECT-IDENTITY.json](PROJECT-IDENTITY.json)，源码头和安装包同步携带公司、开发者及本仓库来源。
+
+本整合项目：**https://github.com/scxai-top/xinqiao-dsh-workbench**（本版设为公开仓库）。
 
 ![委派指挥台实际界面：主 AI、两个真实 Codex 执行窗口与结果回收](docs/screenshots/delegation-command-center.png)
 
@@ -16,13 +20,13 @@
 
 ## 下载哪一个
 
-到本仓库 **Releases → v0.4.0-preview.1**，只下载与你电脑对应的 **一个 ZIP**，解压后运行安装脚本。GitHub 自动提供的 Source code ZIP 是源码，不能直接作为 DSH 插件安装。
+到本仓库 **Releases → v0.4.0-preview.2**，只下载与你电脑对应的 **一个 ZIP**，解压后运行安装脚本。GitHub 自动提供的 Source code ZIP 是源码，不能直接作为 DSH 插件安装。
 
 | 你的电脑 | 唯一需要的文件 | 验收状态 |
 | --- | --- | --- |
-| Apple Silicon Mac | `xinqiao-dsh-workbench-0.4.0-preview.1-macos-arm64.zip` | 本机组件已有真实模型/CLI 验收；整合包另做加载检查 |
-| Windows Intel / AMD x64 | `xinqiao-dsh-workbench-0.4.0-preview.1-windows-x64.zip` | 跨平台预览，等待用户 Windows 真机验收 |
-| Windows ARM64 DSH | `xinqiao-dsh-workbench-0.4.0-preview.1-windows-arm64.zip` | 跨平台预览，等待用户 Windows 真机验收 |
+| Apple Silicon Mac | `xinqiao-dsh-workbench-0.4.0-preview.2-macos-arm64.zip` | 本机组件已有真实模型/CLI 验收；整合包另做加载检查 |
+| Windows Intel / AMD x64 | `xinqiao-dsh-workbench-0.4.0-preview.2-windows-x64.zip` | 跨平台预览，等待用户 Windows 真机验收 |
+| Windows ARM64 DSH | `xinqiao-dsh-workbench-0.4.0-preview.2-windows-arm64.zip` | 跨平台预览，等待用户 Windows 真机验收 |
 
 - Mac 双击 `install-macos.command`。
 - Windows 先确保官方 `dsh` 在 PATH，再运行 `install-windows.ps1`。不要通过未知脚本更改系统执行策略。

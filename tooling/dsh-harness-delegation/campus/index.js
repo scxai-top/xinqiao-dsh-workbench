@@ -1,3 +1,11 @@
+/* XINQIAO-PROJECT-IDENTITY-BEGIN
+ * Project: 鑫桥 · DSH 委派工作台
+ * Project copyright (own contributions and modifications): © 2026 湘潭市元构科技有限责任公司
+ * Developer / Maintainer: 单蔡鑫 <3239004397@qq.com>
+ * Canonical source: https://github.com/scxai-top/xinqiao-dsh-workbench
+ * Scope: 原创贡献、项目整合与有权授权的修改部分；第三方声明继续保留。
+ * Rights notice: 侵权必究。依适用许可正常使用、修改、分发和商用不受本声明禁止。
+ * XINQIAO-PROJECT-IDENTITY-END */
 /** Copyright 2026 单蔡鑫. Apache-2.0. Native DSH plugin, no second LLM/server. */
 import { join } from 'node:path'
 import { readFileSync } from 'node:fs'
@@ -44,7 +52,7 @@ export async function apply(ctx,config={}) {
   const directory=config.directory??join(profile.dir,'data','xinqiao-campus-partner')
   const store=new CampusStore(directory)
   await store.list()
-  ctx.provide('xinqiaoCampus',{store,directory,version:'0.4.0-preview.1'})
+  ctx.provide('xinqiaoCampus',{store,directory,version:'0.4.0-preview.2'})
   ctx.effect(()=>()=>store.queue)
   const sessionFor = async (agent,{write=false}={}) => {
     if (!agent?.session?.id || get(ctx,'agents')?.get?.(agent.session.id)!==agent || agent.id!==agent.session.id) fail('需要当前真实 DSH 主对话','CAMPUS_DENIED')
@@ -136,7 +144,7 @@ export async function apply(ctx,config={}) {
           return json({collaboration:collaborationView(project),execution:await executions.read(project,url.searchParams.get('round_id'),request.signal)})
         }
         if(action!=='snapshot')fail('不支持的查询')
-        return json({version:'0.4.0-preview.1',nativeDsh:true,model:'当前主 AI 调度原委派；不切换主模型',projects:await store.list(),sessions:await nativeSessions(),delegationAvailable:Boolean(get(ctx,'tools')?.get?.('harness_session')),canStart:typeof get(ctx,'sessionController')?.prompt==='function'})
+        return json({version:'0.4.0-preview.2',nativeDsh:true,model:'当前主 AI 调度原委派；不切换主模型',projects:await store.list(),sessions:await nativeSessions(),delegationAvailable:Boolean(get(ctx,'tools')?.get?.('harness_session')),canStart:typeof get(ctx,'sessionController')?.prompt==='function'})
       }
       const body=await bodyOf(request)
       if(!record(body)||Object.keys(body).some(k=>!['action','input'].includes(k))||!record(body.input))fail('操作格式无效')

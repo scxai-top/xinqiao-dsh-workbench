@@ -1,3 +1,11 @@
+/* XINQIAO-PROJECT-IDENTITY-BEGIN
+ * Project: 鑫桥 · DSH 委派工作台
+ * Project copyright (own contributions and modifications): © 2026 湘潭市元构科技有限责任公司
+ * Developer / Maintainer: 单蔡鑫 <3239004397@qq.com>
+ * Canonical source: https://github.com/scxai-top/xinqiao-dsh-workbench
+ * Scope: 原创贡献、项目整合与有权授权的修改部分；第三方声明继续保留。
+ * Rights notice: 侵权必究。依适用许可正常使用、修改、分发和商用不受本声明禁止。
+ * XINQIAO-PROJECT-IDENTITY-END */
 /** File parsing/export reuse npm open-source libraries; no Python/Web server. */
 import mammoth from 'mammoth'
 import { unzipSync, zipSync, strToU8 } from 'fflate'
@@ -44,7 +52,7 @@ export async function buildArchive(project, report, files) {
   children.push(headingParagraph('来源登记与过程记录',HeadingLevel.HEADING_1))
   for (const s of project.sources) children.push(new Paragraph({ children: runs(`[${s.id}] ${s.title}（${s.status}）\n${s.url}\n${s.note}`) }))
   for (const event of project.events) children.push(new Paragraph({ children: runs(`${event.at}\n${event.action}`) }))
-  const doc = new Document({ creator: '单蔡鑫 / 鑫桥伙伴', title: project.brief.title,
+  const doc = new Document({ creator: '湘潭市元构科技有限责任公司 / 单蔡鑫 / 鑫桥委派工作台', title: project.brief.title,
     styles: { default: { document: { run: { font: { ascii:'Times New Roman', hAnsi:'Times New Roman', eastAsia:'SimSun' }, size: 24 }, paragraph: { spacing: { after: 120, line: 264 } } } } },
     sections: [{ children }] })
   const word = await Packer.toBuffer(doc)

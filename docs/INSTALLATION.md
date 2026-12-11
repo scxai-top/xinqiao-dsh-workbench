@@ -1,6 +1,6 @@
 # 整合安装与回退
 
-版本 0.4.0-preview.1，稳定主包名 @local/dsh-harness-delegation。
+版本 0.4.0-preview.2，稳定主包名 @local/dsh-harness-delegation。
 
 ## 新安装
 
@@ -19,7 +19,7 @@
 
 ```sh
 dsh plugin --profile desktop remove @local/dsh-campus-partner --offline --ignore-scripts --config.auto-install-peers=false
-dsh plugin --profile desktop add /绝对路径/local-dsh-harness-delegation-0.4.0-preview.1-macos-arm64.tgz --offline --ignore-scripts --config.auto-install-peers=false
+dsh plugin --profile desktop add /绝对路径/local-dsh-harness-delegation-0.4.0-preview.2-macos-arm64.tgz --offline --ignore-scripts --config.auto-install-peers=false
 ```
 
 保存输入、退出并重启 DSH。仅磁盘安装完成不证明进程已加载新版。
@@ -32,4 +32,4 @@ dsh plugin --profile desktop add /绝对路径/local-dsh-harness-delegation-0.4.
 
 ## GitHub 更新
 
-整合版内的更新源指向 scxai-top/xinqiao-dsh-workbench，旧版主插件仍保留原仓库来源。新仓库默认私有，需要本机 gh 的授权；正式内置更新会查找非草稿、非 GitHub prerelease 的最新 Release 与对应平台 tgz，本次预览版提供手动安装，不把预览上传写成自动更新已触发。
+整合版内的更新源指向 scxai-top/xinqiao-dsh-workbench，旧版主插件仍保留原仓库来源。整合仓库本版改为公开，公开发行包可匿名检查；正式内置更新会查找非草稿、非 GitHub prerelease 的最新 Release 与对应平台 tgz，本次预览版提供手动安装，不把预览上传写成自动更新已触发。

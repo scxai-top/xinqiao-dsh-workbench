@@ -1,3 +1,11 @@
+/* XINQIAO-PROJECT-IDENTITY-BEGIN
+ * Project: 鑫桥 · DSH 委派工作台
+ * Project copyright (own contributions and modifications): © 2026 湘潭市元构科技有限责任公司
+ * Developer / Maintainer: 单蔡鑫 <3239004397@qq.com>
+ * Canonical source: https://github.com/scxai-top/xinqiao-dsh-workbench
+ * Scope: 原创贡献、项目整合与有权授权的修改部分；第三方声明继续保留。
+ * Rights notice: 侵权必究。依适用许可正常使用、修改、分发和商用不受本声明禁止。
+ * XINQIAO-PROJECT-IDENTITY-END */
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFile} from 'node:fs/promises'
@@ -7,7 +15,7 @@ import {composeClient} from '../../scripts/compose-client.mjs'
 const base=new URL('../../tooling/dsh-harness-delegation/',import.meta.url)
 test('one package declares core plus campus, all modules and exact dependencies',async()=>{
  const m=JSON.parse(await readFile(new URL('package.json',base)))
- assert.equal(m.name,'@local/dsh-harness-delegation');assert.equal(m.version,'0.4.0-preview.1')
+ assert.equal(m.name,'@local/dsh-harness-delegation');assert.equal(m.version,'0.4.0-preview.2')
  assert.equal(m.exports['./campus'],'./campus/index.js')
  for(const name of ['campus/index.js','campus/execution.js','campus/collaboration.js','campus/store.js','campus/documents.js','campus/skills/campus-partner/SKILL.md','SUITE-COMPONENTS.json']){assert(m.files.includes(name));await readFile(new URL(name,base))}
  for(const name of ['docx','mammoth','fflate'])assert(m.bundledDependencies.includes(name))
