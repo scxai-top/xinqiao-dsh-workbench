@@ -10,14 +10,10 @@
 | --- | --- |
 | 正式名称 | 鑫桥 · DSH 委派工作台 / XinBridge DSH Delegation Workbench |
 | 当前安装版本 | **v0.4.0-preview.2**，单包整合预览版 |
-| 项目版权主体 | **湘潭市元构科技有限责任公司**，限有权授权的原创、整合和修改贡献 |
-| 开发者及维护者 | **单蔡鑫** |
-| 公开邮箱 | **3239004397@qq.com** |
 | 官方整合仓库 | [scxai-top/xinqiao-dsh-workbench](https://github.com/scxai-top/xinqiao-dsh-workbench)（公开） |
 | 最新安装包 | [v0.4.0-preview.2 下载页](https://github.com/scxai-top/xinqiao-dsh-workbench/releases/tag/v0.4.0-preview.2) |
 | 软件形式 | 一个 DSH 原生插件安装包，内部按执行核心、指挥台和应用模块分层 |
 
-**© 2026 湘潭市元构科技有限责任公司。侵权必究。** 有权授权部分继续按 Apache-2.0 允许使用、修改、分发和商用，并保留适用的来源、版权、许可及修改声明。第三方材料继续适用原有许可。详见 [版权说明](COPYRIGHT.md)、[NOTICE](NOTICE) 和 [机器可读项目身份](PROJECT-IDENTITY.json)。
 
 ## 介绍导航
 
@@ -25,7 +21,7 @@
 
 ## 实际界面
 
-![实际 DSH 委派指挥台：主 AI 调度关系、独立 Codex 执行窗口与结果回收](docs/screenshots/delegation-command-center.png)
+![实际 DSH 委派指挥台：主 AI 调度关系、独立 Codex 执行窗口与结果回收](docs/screenshots/delegation-public-overview.png)
 
 截图来自 **2026-12-11 的真实 macOS DSH 操作**，展示指挥台 preview.2 基线中的合成校园验收任务。CLI 回复、任务状态和耗时来自真实执行，整合版沿用同一界面组件。截图不是界面原型，也不代表已经验证真实学生收益。
 
@@ -289,7 +285,7 @@ npm run pack -- windows-arm64
 | 真实多任务协作 | 基线实测 DeepSeek-V4.1-Flash 主持、两轮共四个 Codex/GPT-6.2-Sol 子任务，准确回读并保存取舍 |
 | 可视化执行 | 实际 DSH 桌面操作核对关系图、回复窗口、耗时、步骤、事件和节点定位 |
 | 单包整合 | preview.1 通过官方 DSH CLI 安装、进程加载、冷启动恢复及卸载检查；同包核心和校园服务实际加载 |
-| 当前署名版 | preview.2 的 18 项整合/校园检查、核心 smoke 和三平台归档/入口检查通过，不改委派逻辑 |
+| 当前预览版 | preview.2 的 18 项整合/校园检查、核心 smoke 和三平台归档/入口检查通过，不改委派逻辑 |
 | 其他核心检查 | 整合基线另有 23 项 GitHub 更新、委派目标和可见会话检查通过 |
 | 各平台及 CLI | Windows 尚未真机验收；适配目录不是所有提供商的实机验证清单 |
 | 资料与检索 | 来源需要学生核验；PDF 仅归档，未实现 OCR；联网取决于 DSH 实际可用工具 |
@@ -303,14 +299,14 @@ npm run pack -- windows-arm64
 - [演示流程](docs/campus/DEMO.md)：围绕主 AI 调动其他 AI 展示，需求表和报告作为辅助。
 - [架构说明](docs/ARCHITECTURE.md)：执行核心、指挥台、应用模块和单包构建的关系。
 - [安装与回退](docs/INSTALLATION.md)：平台选择、旧版迁移、重启和恢复。
-- [版本记录](RELEASE-NOTES.md)：本次整合和公司署名版本的变化。
-- [实际界面原图](docs/screenshots/delegation-command-center.png)：合成功能验收截图，可在注明背景后用于材料。
+- [版本记录](RELEASE-NOTES.md)：整合版的功能与维护变化。
+- [实际界面原图](docs/screenshots/delegation-public-overview.png)：合成功能验收截图，可在注明背景后用于材料。
 
-## 项目来源、版权与联系
+## 项目来源与许可
 
-**本整合项目版权主体：湘潭市元构科技有限责任公司。开发者、维护者：单蔡鑫。公开邮箱：3239004397@qq.com。**
 
-官方入口为 [scxai-top/xinqiao-dsh-workbench](https://github.com/scxai-top/xinqiao-dsh-workbench)。源码头、[PROJECT-IDENTITY.json](PROJECT-IDENTITY.json)、主包元信息和版权文件同步携带公司、姓名及本仓库来源。
+
+官方入口为 [scxai-top/xinqiao-dsh-workbench](https://github.com/scxai-top/xinqiao-dsh-workbench)。
 
 本仓库整合维护者已有两个项目的组件：
 
@@ -319,6 +315,6 @@ npm run pack -- windows-arm64
 
 旧仓库和历史来源保留。原创与有权授权的修改部分按 Apache-2.0 提供，允许依许可使用、修改、分发和商用；侵害合法权利或违反适用许可的行为依法追究。第三方宿主、SDK、图标、品牌和已有 LGPL 材料继续适用各自许可，不能写成全部由本项目从零原创。
 
-相关文件：[LICENSE](LICENSE) · [NOTICE](NOTICE) · [COPYRIGHT.md](COPYRIGHT.md) · [第三方声明](tooling/dsh-harness-delegation/THIRD-PARTY-NOTICES.txt) · [CLI 图标声明](tooling/dsh-harness-delegation/CLI-BRAND-LICENSE.txt)。
+相关文件：[LICENSE](LICENSE) · [第三方声明](tooling/dsh-harness-delegation/THIRD-PARTY-NOTICES.txt) · [CLI 图标声明](tooling/dsh-harness-delegation/CLI-BRAND-LICENSE.txt)。
 
 本项目是独立第三方 DSH 插件，非 DeepSeek、OpenAI、Anthropic 等厂商官方产品。
