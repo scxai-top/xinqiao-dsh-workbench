@@ -1,0 +1,26 @@
+{
+  "name": "xinqiao-dsh-workbench-workspace",
+  "private": true,
+  "version": "0.4.0-preview.1",
+  "type": "module",
+  "author": {
+    "name": "单蔡鑫",
+    "email": "3239004397@qq.com"
+  },
+  "license": "SEE LICENSE IN COPYRIGHT.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scxai-top/xinqiao-dsh-workbench.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "prepare:client": "node scripts/compose-client.mjs",
+    "test": "node --test tests/campus/*.test.mjs tests/integration/*.test.mjs",
+    "test:core": "node tooling/dsh-harness-delegation/run-tests.mjs",
+    "smoke": "node tooling/dsh-harness-delegation/runtime-smoke.mjs",
+    "pack": "node scripts/pack-suite.mjs",
+    "setup": "npm ci --prefix tooling/dsh-harness-delegation/adapter-dependencies --ignore-scripts && node scripts/link-dev-dependencies.mjs"
+  }
+}

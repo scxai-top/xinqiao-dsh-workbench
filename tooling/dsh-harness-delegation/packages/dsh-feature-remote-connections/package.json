@@ -1,0 +1,60 @@
+{
+  "name": "@local/dsh-feature-remote-connections",
+  "version": "0.2.1",
+  "type": "module",
+  "description": "Independent Remote Connections feature for DeepSeek Harness",
+  "os": [
+    "darwin"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "host.js",
+    "descriptor.js",
+    "plugin-manifest.js",
+    "remote-connections.mjs",
+    "feature-http.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0",
+    "@deepseek-ai/dsh-agent": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": [
+        "darwin"
+      ]
+    },
+    "plugin": {
+      "manifestVersion": "1.0.0",
+      "id": "remote-connections",
+      "displayName": "Remote Connections",
+      "hostContractVersion": "1.1.0",
+      "dshCompatibility": ">=0.2.2-rc.1 <0.3.0",
+      "entry": "./index.js",
+      "capabilities": [
+        "target-management",
+        "version-diagnostics"
+      ],
+      "storageNamespace": "remote-connections",
+      "routes": [
+        "/api/local-harness-remote-connections"
+      ],
+      "dependencies": [],
+      "reload": {
+        "mode": "restart-required"
+      }
+    }
+  }
+}

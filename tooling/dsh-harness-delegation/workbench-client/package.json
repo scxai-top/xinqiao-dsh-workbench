@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-harness-workbench-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Unified Harness and model controls for the native DSH conversation",
+  "files": ["index.js", "client.js"],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    }
+  }
+}

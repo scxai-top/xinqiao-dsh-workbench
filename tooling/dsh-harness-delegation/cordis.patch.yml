@@ -1,0 +1,178 @@
+- insert:
+    - id: local-dsh-harness-management
+      name: '@local/dsh-harness-delegation/management'
+      config: {}
+    - id: local-dsh-harness-delegation
+      name: '@local/dsh-harness-delegation'
+      config:
+        graceMs: 3000
+        rpcTimeoutMs: 30000
+        maxFrameBytes: 8388608
+        stderrMaxBytes: 65536
+        maxTaskChars: 65536
+        maxResultChars: 12000
+        maxOutputChars: 65536
+        maxListItems: 20
+        maxWaitMs: 60000
+        toolTimeoutMs: 120000
+        promptOrder: 70
+    - id: local-dsh-harness-workbench-composition
+      name: '@local/dsh-harness-delegation/workbench-host/composition'
+      config:
+        presets:
+          default: standard
+        controller: {}
+    - id: local-dsh-harness-workbench
+      name: '@local/dsh-harness-delegation/workbench-host/index'
+    - id: local-dsh-harness-workbench-http
+      name: '@local/dsh-harness-delegation/workbench-http'
+    - id: local-dsh-harness-codex-driver
+      name: '@local/dsh-harness-delegation/workbench-driver/codex-plugin'
+    - id: local-dsh-harness-claude-driver
+      name: '@local/dsh-harness-delegation/workbench-driver/claude-plugin'
+    - id: local-dsh-harness-qwen-driver
+      name: '@local/dsh-harness-delegation/workbench-driver/external-plugin'
+      config:
+        harnessId: qwen-code
+    - id: local-dsh-harness-kimi-driver
+      name: '@local/dsh-harness-delegation/workbench-driver/external-plugin'
+      config:
+        harnessId: kimi-code
+    - id: local-dsh-harness-generic-drivers
+      name: '@local/dsh-harness-delegation/workbench-driver/generic-plugin'
+    - id: local-dsh-harness-codex-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/codex
+        name: Codex
+        plugins: []
+    - id: local-dsh-harness-claude-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/claude
+        name: Claude Code
+        plugins: []
+    - id: local-dsh-harness-workbench-client
+      name: '@local/dsh-harness-workbench-client'
+    - id: local-dsh-harness-qwen-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/qwen-code
+        name: Qwen Code
+        plugins: []
+    - id: local-dsh-harness-kimi-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/kimi-code
+        name: Kimi Code
+        plugins: []
+    - id: local-dsh-harness-pi-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/pi
+        name: Pi
+        plugins: []
+    - id: local-dsh-harness-opencode-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/opencode
+        name: OpenCode
+        plugins: []
+    - id: local-dsh-harness-grok-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/grok
+        name: Grok
+        plugins: []
+    - id: local-dsh-harness-omp-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/omp
+        name: Oh My Pi
+        plugins: []
+    - id: local-dsh-harness-antigravity-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/antigravity
+        name: Antigravity CLI
+        plugins: []
+    - id: local-dsh-harness-kiro-cli-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/kiro-cli
+        name: Kiro CLI
+        plugins: []
+    - id: local-dsh-harness-gemini-cli-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/gemini-cli
+        name: Gemini CLI
+        plugins: []
+    - id: local-dsh-harness-codebuddy-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/codebuddy
+        name: CodeBuddy
+        plugins: []
+    - id: local-dsh-harness-workbuddy-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/workbuddy
+        name: WorkBuddy
+        plugins: []
+    - id: local-dsh-harness-cursor-cli-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/cursor-cli
+        name: Cursor CLI
+        plugins: []
+    - id: local-dsh-harness-hermes-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/hermes
+        name: Hermes
+        plugins: []
+    - id: local-dsh-harness-qoder-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/qoder
+        name: Qoder
+        plugins: []
+    - id: local-dsh-harness-qoder-cn-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/qoder-cn
+        name: Qoder CN
+        plugins: []
+    - id: local-dsh-harness-zcode-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/zcode
+        name: ZCode
+        plugins: []
+    - id: local-dsh-harness-devin-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/devin
+        name: Devin
+        plugins: []
+    - id: local-dsh-harness-copilot-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: local-harness/copilot
+        name: GitHub Copilot
+        plugins: []
+    - id: xinqiao-campus-partner
+      name: '@local/dsh-harness-delegation/campus'
+      config: {}
+
+- id: agent
+  disabled: true
+- id: agent-preset-registry
+  disabled: true
+- id: session-controller
+  disabled: true
+- id: ui-model-selection
+  disabled: true
+- id: ui-agent-preset
+  disabled: true

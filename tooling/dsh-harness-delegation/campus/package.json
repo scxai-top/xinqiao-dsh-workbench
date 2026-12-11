@@ -1,0 +1,61 @@
+{
+  "name": "@local/dsh-campus-partner",
+  "displayName": "鑫桥 · 委派指挥台",
+  "version": "0.3.0-preview.2",
+  "type": "module",
+  "description": "DSH 原生委派协作：主 AI 调度其他 AI 研究与质疑，回收真实结果、解释取舍；需求资料和报告支持协作",
+  "author": {
+    "name": "单蔡鑫",
+    "email": "3239004397@qq.com"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scxai-top/xinqiao-campus-team.git"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "files": [
+    "*.js",
+    "cordis.patch.yml",
+    "skills",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "dependencies": {
+    "docx": "9.16.2",
+    "mammoth": "1.13.1",
+    "fflate": "0.8.4"
+  },
+  "bundledDependencies": [
+    "docx",
+    "mammoth",
+    "fflate"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": [
+        "darwin",
+        "win32",
+        "linux"
+      ]
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

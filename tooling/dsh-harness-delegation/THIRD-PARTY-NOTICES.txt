@@ -1,0 +1,70 @@
+Project attribution: XinBridge DSH Delegation Workbench (鑫桥 · DSH 委派工作台).
+Original contributions and modifications for which 单蔡鑫 holds rights:
+Copyright 2026 单蔡鑫; Apache-2.0. See LICENSE, NOTICE and COPYRIGHT.md.
+This does not replace any third-party attribution or license below.
+The GPL v3 text incorporated by LGPL v3 is provided in GNU-GPL-3.0.txt.
+
+Runtime adapter source: DeepSeek Harness development worktree, MIT License.
+Copyright (c) 2026 DeepSeek
+
+preview.26 bundles unmodified runtime dependencies from the committed
+adapter-dependencies/package-lock.json: @qwen-code/sdk 0.1.26 (Apache-2.0),
+@agentclientprotocol/sdk 1.3.0 (Apache-2.0), smol-toml 1.3.4 (MIT),
+diff 8.0.2 (BSD-3-Clause), and their locked runtime closure.
+Each published package retains its license/notice files and package exports.
+RUNTIME-DEPENDENCIES.json records exact versions, registry integrity, source
+file digests and lock hash. Qwen ESM/CJS sources are copied without rewriting.
+The lock resolves MCP SDK 1.32.2, top-level Zod 4.6.7 and Qwen-local Zod
+3.25.76; these are distinct from DSH's Zod 4.4.3 peer.
+Compiler peers and development fixtures/tests are excluded from runtime.
+
+The independent Sub2API test account connection directly uses the same locked
+@modelcontextprotocol/sdk 1.32.2 (MIT) for OAuth PKCE, dynamic registration,
+token exchange/rotation and Streamable HTTP MCP. This adds a direct declaration,
+without updating the existing SDK or its locked dependency closure.
+
+OpenAI and Claude icon paths: LobeHub lobe-icons, MIT License.
+Copyright (c) 2023 LobeHub
+Source: https://github.com/lobehub/lobe-icons
+Files: packages/static-svg/icons/openai.svg, packages/static-svg/icons/claude.svg
+Brand marks identify the corresponding Harness; trademarks belong to their owners.
+
+Bundled dependency: Zod 4.4.3, MIT License.
+Copyright (c) 2025 Colin McDonnell
+
+Qwen Code and Kimi Code brand SVG resources:
+Source: BytePioneer-AI/codex-host, commit
+646151b590baa3c4cac6e3bb84cbf5d73bb35ec9,
+packages/adapters/{qwen-code,kimi-code}/assets/icon.svg.
+Upstream repository license: LGPL-3.0-only; see CLI-BRAND-LICENSE.txt.
+The unmodified SVG source is preserved as percent-encoded data in cli-brands.json.
+Regenerate with generate-cli-brands.mjs against the recorded reference commit.
+These artwork assets identify their respective products; trademarks belong to
+their owners. This notice does not relicense the rest of this plugin.
+
+installation-version.js adapts the version comparison in
+BytePioneer-AI/codex-host, commit 646151b590baa3c4cac6e3bb84cbf5d73bb35ec9,
+packages/harness-discovery/src/installation.ts.
+That source module is LGPL-3.0-only; the upstream license text is included in
+CLI-BRAND-LICENSE.txt. Changes add strict three-component SemVer validation.
+The adapted source is shipped directly in the archive.
+
+The following terms apply to both components:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

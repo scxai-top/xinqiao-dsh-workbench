@@ -1,0 +1,4 @@
+- insert:
+    - id: xinqiao-campus-partner
+      name: '@local/dsh-campus-partner'
+      config: {}

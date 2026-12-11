@@ -1,0 +1,30 @@
+鑫桥 · DSH 委派工作台 / XinBridge DSH Delegation Workbench
+Copyright 2026 单蔡鑫
+Developer / Maintainer: 单蔡鑫
+Contact: 3239004397@qq.com
+Project source: https://github.com/scxai-top/deepseek-harness-delegation
+Original GitHub owner: scxai-top
+Original GitHub repository: scxai-top/deepseek-harness-delegation
+For applicable distributed derivatives, preserve the original project source
+notice and identify your own changes separately under the governing license.
+Renaming a fork does not change the original project source attribution.
+Original package identity: @local/dsh-harness-delegation
+
+This attribution applies only to original contributions and modifications
+for which 单蔡鑫 holds the relevant rights. Those contributions are licensed
+under the Apache License, Version 2.0. See LICENSE and COPYRIGHT.md.
+
+Third-party code, dependencies and artwork retain their own copyright and
+license terms. See THIRD-PARTY-NOTICES.txt, CLI-BRAND-LICENSE.txt,
+GNU-GPL-3.0.txt and the bundled dependencies' license/notice files.
+This NOTICE does not relicense third-party material or modify the licenses.
+The workbench is an independent third-party plugin, not an official product
+of DeepSeek, OpenAI, Anthropic or other CLI vendors.
+
+For distributed derivatives, preserve applicable attribution notices under
+the governing licenses and prominently identify changed files. You may add
+your own copyright and attribution for your modifications. You are not
+required to retain our UI branding or obtain approval for ordinary edits.
+
+整合版本：鑫桥 DSH 委派工作台，https://github.com/scxai-top/xinqiao-dsh-workbench
+整合者：单蔡鑫，2026-12-11。组件来源及准确基线见 tooling/dsh-harness-delegation/SUITE-COMPONENTS.json。

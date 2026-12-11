@@ -1,0 +1,19 @@
+{
+  "name": "dsh-adapter-dependency-baseline",
+  "private": true,
+  "type": "module",
+  "description": "Isolated, locked SDK test dependencies for CLI-2 and CLI-3; not a desktop bundle",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@qwen-code/sdk": "0.1.26",
+    "@agentclientprotocol/sdk": "1.3.0",
+    "diff": "8.0.2",
+    "smol-toml": "1.3.4",
+    "docx": "9.16.2",
+    "mammoth": "1.13.1",
+    "fflate": "0.8.4"
+  }
+}

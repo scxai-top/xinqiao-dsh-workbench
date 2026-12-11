@@ -1,0 +1,19 @@
+{
+  "name": "local-workbench-driver-test",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0" },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-agent": ">=0.2.2-rc.1 <0.3.0",
+    "@deepseek-ai/dsh-scope": ">=0.2.2-rc.1 <0.3.0",
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.1 <0.3.0",
+    "@deepseek-ai/dsh-session": ">=0.2.2-rc.1 <0.3.0",
+    "@deepseek-ai/dsh-storage-domain": ">=0.2.2-rc.1 <0.3.0",
+    "@deepseek-ai/dsh-user-approval": ">=0.2.2-rc.1 <0.3.0",
+    "@deepseek-ai/dsh-user-questions": ">=0.2.2-rc.1 <0.3.0",
+    "zod": "4.4.3"
+  },
+  "exports": { "./probe": "./installed-probe.mjs", "./preflight-probe": "./preflight-installed-probe.mjs", "./idle-probe": "./idle-installed-probe.mjs" },
+  "dsh": { "bundle": { "patch": "./test-patch.yml" } }
+}

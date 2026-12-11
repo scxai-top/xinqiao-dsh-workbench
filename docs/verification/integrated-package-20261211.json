@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "version": "0.4.0-preview.1",
+  "packageSha256": "d42304211425bdf673220679d313ffed8534604114d8bf74f2588ddac4d3df17",
+  "passed": true,
+  "personalProfileModified": false,
+  "realModelRequests": false,
+  "stages": [
+    {
+      "mode": "create",
+      "passed": true,
+      "watchLoaded": true,
+      "campusLoaded": true,
+      "confinement": {
+        "workspaceWrite": true,
+        "outsideDenied": true,
+        "readOnlyDenied": true,
+        "engine": "installed DSH sandbox",
+        "nativeHarnessTest": false
+      }
+    },
+    {
+      "mode": "restore",
+      "passed": true,
+      "watchLoaded": true,
+      "campusLoaded": true,
+      "confinement": {
+        "workspaceWrite": true,
+        "outsideDenied": true,
+        "readOnlyDenied": true,
+        "engine": "installed DSH sandbox",
+        "nativeHarnessTest": false
+      }
+    },
+    {
+      "mode": "uninstalled",
+      "passed": true,
+      "watchLoaded": false,
+      "campusLoaded": false,
+      "confinement": null
+    }
+  ]
+}

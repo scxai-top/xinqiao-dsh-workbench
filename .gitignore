@@ -1,0 +1,17 @@
+node_modules/
+artifacts/
+dist/
+deliverables/
+coverage/
+**/data/
+**/tools/
+.env
+.env.*
+*.log
+.DS_Store
+# Local engineering journal stays on this machine.
+/docs/project-history/
+
+# Ignore dependency symlinks as well as directories.
+**/node_modules
+/node_modules

@@ -1,0 +1,17 @@
+{
+  "version": "0.4.0-preview.1",
+  "components": {
+    "delegation-core": {
+      "version": "0.1.9-preview.64",
+      "commit": "529491a"
+    },
+    "command-center": {
+      "version": "0.3.0-preview.2",
+      "commit": "6d7ff8a"
+    },
+    "campus-application": {
+      "enabled": true
+    }
+  },
+  "sourceRepository": "scxai-top/xinqiao-dsh-workbench"
+}

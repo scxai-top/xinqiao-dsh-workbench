@@ -1,0 +1,15 @@
+export const pluginManifest = Object.freeze({
+  manifestVersion: '1.0.0',
+  id: 'remote-connections',
+  packageName: '@local/dsh-feature-remote-connections',
+  displayName: 'Remote Connections',
+  version: '0.2.1',
+  hostContractVersion: '1.1.0',
+  dshCompatibility: '>=0.2.2-rc.1 <0.3.0',
+  entry: './index.js',
+  capabilities: Object.freeze(['target-management', 'version-diagnostics']),
+  storageNamespace: 'remote-connections',
+  routes: Object.freeze(['/api/local-harness-remote-connections']),
+  dependencies: Object.freeze([]),
+  reload: Object.freeze({ mode: 'restart-required' }),
+})
